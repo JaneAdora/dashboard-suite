@@ -97,7 +97,7 @@ Notes:
 - gst: reuse commits.rs repo discovery. Exit-with-command examples: `cd <repo>`, `git checkout <sha>`, `git diff <sha>`.
 - clip security: the clipboard can hold secrets. Default card shows a short truncated preview; a `~/.config/launchers/clip.toml` flag hides content (count plus age only). The standalone always shows full entries.
 - op: never renders secrets in `--summary --json`; copy auto-clears the clipboard after 30s (spawn a delayed clear). Uses the skai-agent-v2 token via `~/.local/bin/op`.
-- hub: `--summary --json` redacts personalAccessKey and tokens; emits name, accountId, accountType, and the default flag. Open-URL form: `https://app.hubspot.com/contacts/<accountId>`. Audit 2026-05-20: 8 portals, default rep-cap-sandbox (50543830).
+- hub: `--summary --json` redacts personalAccessKey and tokens; emits name, accountId, accountType, and the default flag. Open-URL form: `https://app.hubspot.com/contacts/<accountId>`. Example output: `<portal-name> (<accountId>)` for the default portal.
 - agent: least-defined; overlaps `recall` (Claude Code sessions). Scope to launching / resuming non-CC agent CLIs only; recall keeps CC. Refine during its wave.
 - Termux / off-host: docker / svc / port detect missing tooling and render an empty card with a "not available here" note; the palette still lists them.
 
